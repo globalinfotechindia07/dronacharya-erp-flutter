@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "643156722107",
+    "project_id": "e-school-saas-d0a43",
+    "storage_bucket": "e-school-saas-d0a43.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:643156722107:android:e21e5aa731167766acc49e",
+        "android_client_info": {
+          "package_name": "com.globalinfotech.dronacharyaerp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwecgBz6JeBRlJ0Cqejihc0IzkFR2DGt4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:643156722107:android:3ba71d7b40aad5fcacc49e",
+        "android_client_info": {
+          "package_name": "com.globalinfotech.eschool"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwecgBz6JeBRlJ0Cqejihc0IzkFR2DGt4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:643156722107:android:0dd3a10711aad9d5acc49e",
+        "android_client_info": {
+          "package_name": "com.globalinfotech.dronacharyaerp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwecgBz6JeBRlJ0Cqejihc0IzkFR2DGt4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

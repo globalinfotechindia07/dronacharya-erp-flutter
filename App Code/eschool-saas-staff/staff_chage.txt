@@ -1,0 +1,17 @@
+CHANGELOG v1.9.2
+=====================================
+
+M	assets/languages/en.json
+M	assets/languages/hi.json
+M	assets/languages/ur.json
+M	lib/app/app.dart
+M	lib/cubits/teacherAcademics/exam/submitExamMarksCubit.dart
+M	lib/data/repositories/studentRepository.dart
+M	lib/ui/screens/home/widgets/chatContainer/newChatContactsScreen.dart
+M	lib/ui/screens/home/widgets/profileContainer.dart
+M	lib/ui/screens/login/loginScreen.dart
+M	lib/ui/screens/teacherAcademics/teacherExamResultScreen.dart
+M	lib/utils/api.dart
+M	lib/utils/constants.dart
+M	lib/utils/labelKeys.dart
+A	lib/utils/unauthenticatedAccessManager.dart
