@@ -60,29 +60,41 @@ class FormField {
   final int? id;
   final String? name;
   final String? type;
+  final List<String>? defaultValues;
 
   FormField({
     this.id,
     this.name,
     this.type,
+    this.defaultValues,
   });
 
   FormField copyWith({
     int? id,
     String? name,
     String? type,
+    List<String>? defaultValues,
   }) {
     return FormField(
       id: id ?? this.id,
       name: name ?? this.name,
       type: type ?? this.type,
+      defaultValues: defaultValues ?? this.defaultValues,
     );
   }
 
   FormField.fromJson(Map<String, dynamic> json)
       : id = json['id'] as int?,
         name = json['name'] as String?,
-        type = json['type'] as String?;
+        type = json['type'] as String?,
+        defaultValues = (json['default_values'] as List<dynamic>?)
+            ?.map((e) => e.toString())
+            .toList();
 
-  Map<String, dynamic> toJson() => {'id': id, 'name': name, 'type': type};
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'name': name,
+        'type': type,
+        'default_values': defaultValues,
+      };
 }
