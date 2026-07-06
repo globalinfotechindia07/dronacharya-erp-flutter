@@ -66,12 +66,17 @@ class _StudentProfileScreenState extends State<StudentProfileScreen> {
   }
 
   /// Formats the display value for different field types
-  String _formatFieldValue(String? data, String? fieldType) {
+  /// Formats the display value for different field types
+  String _formatFieldValue(
+    String? data,
+    String? fieldType,
+    List<String>? defaultValues,
+  ) {
     if (data == null || data.isEmpty) {
       return Utils.formatEmptyValue('');
     }
 
-    // For checkbox fields, parse JSON array and display as comma-separated values
+    // For checkbox fields, data already stores selected labels as JSON array
     if (fieldType?.toLowerCase() == 'checkbox') {
       try {
         final List<dynamic> values = jsonDecode(data);
@@ -79,6 +84,18 @@ class _StudentProfileScreenState extends State<StudentProfileScreen> {
       } catch (e) {
         return data;
       }
+    }
+
+    // For dropdown fields, data stores the selected index into default_values
+    if (fieldType?.toLowerCase() == 'dropdown') {
+      final int? index = int.tryParse(data);
+      if (index != null &&
+          defaultValues != null &&
+          index >= 0 &&
+          index < defaultValues.length) {
+        return defaultValues[index];
+      }
+      return Utils.formatEmptyValue(data);
     }
 
     return Utils.formatEmptyValue(data);
@@ -409,6 +426,7 @@ class _StudentProfileScreenState extends State<StudentProfileScreen> {
                             : _formatFieldValue(
                                 details.data,
                                 fieldType,
+                                details.formField?.defaultValues,
                               ),
                         iconColor: Theme.of(context).scaffoldBackgroundColor,
                         iconUrl: Utils.getIconForFieldType(fieldType),
